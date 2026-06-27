@@ -1,0 +1,21 @@
+# Node.js / React
+node_modules/
+build/
+.env
+
+# Java / Spring Boot
+target/
+*.jar
+*.war
+*.class
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Database dumps
+*.sql
